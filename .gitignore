@@ -1,4 +1,5 @@
 .idx/
+.idx
 .venv/
-
+.env
 /home/user/autogen/.idx/

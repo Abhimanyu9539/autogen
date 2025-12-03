@@ -1,1 +1,4 @@
 autogen-agentchat
+autogen_ext
+autogen-ext[openai]
+dotenv
